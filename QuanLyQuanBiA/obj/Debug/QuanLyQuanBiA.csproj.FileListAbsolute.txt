@@ -1,0 +1,7 @@
+D:\Bai_Thuc_Hanh_Figma_WinForms_QuanLyQuanBiA_10Bang\QuanLyQuanBiA\bin\Debug\QuanLyQuanBiA.exe.config
+D:\Bai_Thuc_Hanh_Figma_WinForms_QuanLyQuanBiA_10Bang\QuanLyQuanBiA\bin\Debug\QuanLyQuanBiA.exe
+D:\Bai_Thuc_Hanh_Figma_WinForms_QuanLyQuanBiA_10Bang\QuanLyQuanBiA\bin\Debug\QuanLyQuanBiA.pdb
+D:\Bai_Thuc_Hanh_Figma_WinForms_QuanLyQuanBiA_10Bang\QuanLyQuanBiA\obj\Debug\QuanLyQuanBiA.csproj.AssemblyReference.cache
+D:\Bai_Thuc_Hanh_Figma_WinForms_QuanLyQuanBiA_10Bang\QuanLyQuanBiA\obj\Debug\QuanLyQuanBiA.csproj.CoreCompileInputs.cache
+D:\Bai_Thuc_Hanh_Figma_WinForms_QuanLyQuanBiA_10Bang\QuanLyQuanBiA\obj\Debug\QuanLyQuanBiA.exe
+D:\Bai_Thuc_Hanh_Figma_WinForms_QuanLyQuanBiA_10Bang\QuanLyQuanBiA\obj\Debug\QuanLyQuanBiA.pdb

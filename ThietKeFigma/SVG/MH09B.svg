@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F2F6F6"/>
+<rect x="0" y="0" width="230" height="800" rx="0" fill="#12252D"/>
+<text x="22" y="52" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">QUẢN LÝ BI A</text>
+<rect x="20" y="75" width="190" height="1" rx="0" fill="#3D565D"/>
+<rect x="12" y="95" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="123" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Sơ đồ bàn</text>
+<rect x="12" y="146" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="174" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Phiên chơi</text>
+<rect x="12" y="197" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="225" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Hóa đơn</text>
+<rect x="12" y="248" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="276" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Danh mục / nhân viên</text>
+<rect x="12" y="299" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="327" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Lịch và đăng ký ca</text>
+<rect x="12" y="350" width="206" height="44" rx="5" fill="#0E7365"/>
+<text x="23" y="378" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Duyệt ca / xử lý</text>
+<rect x="12" y="401" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="429" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Báo cáo doanh thu</text>
+<rect x="0" y="746" width="230" height="54" rx="0" fill="#203D45"/>
+<text x="23" y="777" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#B5CACC">C# WinForms · SQL Server</text>
+<rect x="230" y="0" width="1050" height="58" rx="0" fill="#FFFFFF"/>
+<text x="260" y="36" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Chủ quán mẫu  |  Chủ quán</text>
+<rect x="1145" y="11" width="114" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="1157" y="34" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Đăng xuất</text>
+<text x="260" y="107" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#192F36">Xác nhận công</text>
+<text x="260" y="131" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">Kiểm tra giờ thực tế và chỉ bổ sung giờ khi thiếu dữ liệu.</text>
+<rect x="260" y="151" width="992" height="43" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<rect x="273" y="156" width="198" height="33" rx="4" fill="#FFFFFF"/>
+<text x="283" y="179" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Duyệt và điều chỉnh ca</text>
+<rect x="475" y="156" width="126" height="33" rx="4" fill="#DBEFEA"/>
+<text x="485" y="179" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#0E7365">Xác nhận công</text>
+<rect x="605" y="156" width="118" height="33" rx="4" fill="#FFFFFF"/>
+<text x="615" y="179" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Xử lý sự cố</text>
+<rect x="260" y="205" width="992" height="261" rx="7" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="276" y="234" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Mã đăng ký</text>
+<rect x="276" y="244" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="286" y="267" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">DK001</text>
+<text x="520" y="234" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Ghi chú / lý do</text>
+<rect x="520" y="244" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="530" y="267" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36"></text>
+<text x="764" y="234" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Đánh dấu vắng</text>
+<rect x="764" y="244" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="774" y="267" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">Không</text>
+<text x="974" y="267" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">⌄</text>
+<text x="1008" y="234" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Bổ sung giờ vào</text>
+<rect x="1008" y="244" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="1018" y="267" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">Không</text>
+<text x="1218" y="267" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">⌄</text>
+<text x="276" y="309" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Giờ vào bổ sung</text>
+<rect x="276" y="319" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="286" y="342" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">09/12 14:00</text>
+<text x="486" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">▣</text>
+<text x="520" y="309" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Bổ sung giờ ra</text>
+<rect x="520" y="319" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="530" y="342" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">Không</text>
+<text x="730" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">⌄</text>
+<text x="764" y="309" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Giờ ra bổ sung</text>
+<rect x="764" y="319" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="774" y="342" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">09/12 19:00</text>
+<text x="974" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">▣</text>
+<rect x="276" y="373" width="124" height="37" rx="5" fill="#0E7365" stroke="#0E7365"/>
+<text x="288" y="396" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Xác nhận công</text>
+<rect x="408" y="373" width="89" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="420" y="396" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Làm mới</text>
+<rect x="260" y="480" width="992" height="296" rx="7" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="277" y="510" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Danh sách</text>
+<text x="1077" y="509" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#566F74">Dữ liệu minh họa</text>
+<rect x="276" y="524" width="960" height="38" rx="4" fill="#12252D"/>
+<text x="284" y="548" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Mã ĐK</text>
+<text x="402" y="548" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Mã NV</text>
+<text x="520" y="548" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Vào thực tế</text>
+<text x="682" y="548" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Ra thực tế</text>
+<text x="844" y="548" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Muộn</text>
+<text x="962" y="548" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Sớm</text>
+<text x="1080" y="548" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Trạng thái</text>
+<rect x="276" y="562" width="960" height="38" rx="0" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="284" y="587" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">DK001</text>
+<text x="402" y="587" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">NV01</text>
+<text x="520" y="587" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">09/12 14:12</text>
+<text x="682" y="587" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">09/12 18:45</text>
+<text x="844" y="587" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">12</text>
+<text x="962" y="587" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">15</text>
+<text x="1080" y="587" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">ĐÃ XÁC NHẬN</text>
+</svg>

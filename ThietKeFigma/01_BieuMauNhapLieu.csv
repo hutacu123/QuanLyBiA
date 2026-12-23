@@ -1,0 +1,17 @@
+﻿Mã,Biểu mẫu,Người sử dụng,Dữ liệu đầu vào,Hình thức nhập,Bảng liên quan
+MH01,Đăng nhập,Cả hai,"Máy chủ, CSDL, tài khoản, mật khẩu",Nhập tay,NhanVien
+MH02,Sơ đồ bàn,Cả hai,Mã bàn; chọn dòng bàn,Chọn từ danh sách,"BanBiA, PhienChoi, LuotSuDungBan"
+MH03,Phiên chơi,Cả hai,"Mã phiên, mã dịch vụ, số lượng, mã bàn chuyển",Nhập/chọn,"PhienChoi, LuotSuDungBan, ChiTietDichVu"
+MH04,Hóa đơn,Cả hai,"Mã hóa đơn, phương thức, số tiền thực thu",Chọn + nhập số,HoaDon
+MH05A,Danh mục bàn,Chủ quán,"Mã, tên, loại bàn, giá giờ",Nhập tay,BanBiA
+MH05B,Danh mục dịch vụ,Chủ quán,"Mã, tên, đơn vị, giá bán, trạng thái",Nhập/chọn,DichVu
+MH05C,Nhân viên,Chủ quán,"Mã, họ tên, điện thoại, trạng thái",Nhập/chọn,NhanVien
+MH05D,Tài khoản,Chủ quán,"Mã NV, tên đăng nhập, mật khẩu mới, vai trò, trạng thái tài khoản",Nhập/chọn,NhanVien
+MH06,Tạo và mở lịch ca,Chủ quán,"Tuần, mã ca, ngày, loại ca, số người",Chọn + nhập số,CaLam
+MH06NV,Đăng ký ca,Nhân viên,"Tuần, mã ca, mã đăng ký khi hủy",Chọn từ danh sách,DangKyCa
+MH07,Chấm công / bàn giao,Nhân viên,"Mã đăng ký, lý do bất thường, bàn giao",Nhập/chọn,DangKyCa
+MH08,Báo sự cố,Nhân viên,"Mã đăng ký, mã bàn (nếu có), nội dung",Nhập/chọn,SuCo
+MH09A,"Duyệt, điều chỉnh ca",Chủ quán,"Mã đăng ký, mã ca, mã NV, lý do",Nhập/chọn,"DangKyCa, CaLam"
+MH09B,Xác nhận công,Chủ quán,"Mã đăng ký, ghi chú, vắng, giờ bổ sung",Chọn + nhập tay,DangKyCa
+MH09C,Xử lý sự cố,Chủ quán,"Mã sự cố, hướng xử lý, kết quả",Nhập/chọn,SuCo
+MH10,Báo cáo doanh thu,Chủ quán,Khoảng ngày cần thống kê,Chọn ngày,HoaDon (chỉ đọc)

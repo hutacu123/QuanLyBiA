@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F2F6F6"/>
+<rect x="0" y="0" width="1280" height="90" rx="0" fill="#12252D"/>
+<text x="34" y="54" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700" fill="#FFFFFF">Hình thức nhập liệu</text>
+<text x="34" y="77" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#B5CACC">Phù hợp hệ thống quản lý quán bi a bằng WinForms và SQL Server.</text>
+<rect x="30" y="120" width="600" height="245" rx="12" fill="#FFFFFF" stroke="#CCDADA"/>
+<rect x="52" y="144" width="5" height="34" rx="2" fill="#0E7365"/>
+<text x="70" y="171" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#192F36">Nhập thủ công</text>
+<text x="55" y="220" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="400" fill="#192F36">Tên bàn, tên dịch vụ, họ tên, điện thoại, giá, số lượng, lý do</text>
+<text x="55" y="243" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="400" fill="#192F36">đi muộn/về sớm, bàn giao, nội dung sự cố.</text>
+<rect x="55" y="310" width="550" height="37" rx="4" fill="#DDF0EB"/>
+<text x="68" y="335" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#0E7365">TextBox, NumericUpDown, Button</text>
+<rect x="650" y="120" width="600" height="245" rx="12" fill="#FFFFFF" stroke="#CCDADA"/>
+<rect x="672" y="144" width="5" height="34" rx="2" fill="#0E7365"/>
+<text x="690" y="171" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#192F36">Chọn từ dữ liệu có sẵn</text>
+<text x="675" y="220" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="400" fill="#192F36">Chọn dòng bàn / phiên / hóa đơn / ca; chọn loại ca, vai trò,</text>
+<text x="675" y="243" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="400" fill="#192F36">phương thức thanh toán, khoảng ngày.</text>
+<rect x="675" y="310" width="550" height="37" rx="4" fill="#DDF0EB"/>
+<text x="688" y="335" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#0E7365">DataGridView, ComboBox, DateTimePicker</text>
+<rect x="30" y="392" width="600" height="245" rx="12" fill="#FFFFFF" stroke="#CCDADA"/>
+<rect x="52" y="416" width="5" height="34" rx="2" fill="#0E7365"/>
+<text x="70" y="443" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#192F36">Tự động</text>
+<text x="55" y="492" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="400" fill="#192F36">Sinh mã phiên, lượt bàn, hóa đơn, đăng ký, sự cố; ghi giờ vào/ra</text>
+<text x="55" y="515" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="400" fill="#192F36">từ SQL; tính tiền, trạng thái, số phút đi muộn/sớm.</text>
+<rect x="55" y="582" width="550" height="37" rx="4" fill="#DDF0EB"/>
+<text x="68" y="607" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#0E7365">Stored Procedure, View, Function</text>
+<rect x="650" y="392" width="600" height="245" rx="12" fill="#FFFFFF" stroke="#CCDADA"/>
+<rect x="672" y="416" width="5" height="34" rx="2" fill="#0E7365"/>
+<text x="690" y="443" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#192F36">Nhập Excel</text>
+<text x="675" y="492" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="400" fill="#192F36">Không triển khai nhập Excel vì dữ liệu được nhập theo từng</text>
+<text x="675" y="515" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="400" fill="#192F36">nghiệp vụ, không có yêu cầu nhập hàng loạt.</text>
+<rect x="675" y="582" width="550" height="37" rx="4" fill="#DDF0EB"/>
+<text x="688" y="607" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#0E7365">Có thể mở rộng sau</text>
+<text x="35" y="720" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#192F36">Kiểm tra: không nhập thiếu trường bắt buộc, không trùng mã, giá/số lượng hợp lệ.</text>
+<text x="35" y="758" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="400" fill="#566F74">Các mốc đăng ký và điều kiện thanh toán kiểm tra bằng thủ tục SQL của bài trước.</text>
+</svg>

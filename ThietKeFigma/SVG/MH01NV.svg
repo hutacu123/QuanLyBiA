@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F2F6F6"/>
+<rect x="0" y="0" width="470" height="800" rx="0" fill="#12252D"/>
+<text x="56" y="212" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">QUẢN LÝ</text>
+<text x="56" y="271" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">QUÁN BI A</text>
+<text x="56" y="322" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="400" fill="#A1CEC1">Bàn chơi · Dịch vụ · Ca làm</text>
+<rect x="54" y="356" width="360" height="185" rx="18" fill="#0E7365"/>
+<rect x="70" y="372" width="328" height="153" rx="12" fill="#18564F"/>
+<rect x="100" y="400" width="35" height="35" rx="18" fill="#FFFFFF"/>
+<text x="112" y="423" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#12252D">8</text>
+<rect x="250" y="431" width="35" height="35" rx="18" fill="#FFFFFF"/>
+<text x="262" y="454" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#12252D">3</text>
+<rect x="320" y="386" width="35" height="35" rx="18" fill="#FFFFFF"/>
+<text x="332" y="409" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#12252D">1</text>
+<rect x="570" y="70" width="610" height="660" rx="10" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="618" y="147" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#192F36">Đăng nhập</text>
+<text x="618" y="176" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="400" fill="#566F74">Kết nối cơ sở dữ liệu và đăng nhập để tiếp tục.</text>
+<text x="618" y="233" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Máy chủ SQL Server</text>
+<rect x="618" y="247" width="512" height="46" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="633" y="277" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="400" fill="#192F36">.\SQLEXPRESS</text>
+<text x="618" y="326" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Cơ sở dữ liệu</text>
+<rect x="618" y="340" width="512" height="46" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="633" y="370" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="400" fill="#192F36">QuanLyQuanBiA10Bang</text>
+<text x="618" y="419" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Tên đăng nhập</text>
+<rect x="618" y="433" width="512" height="46" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="633" y="463" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="400" fill="#192F36">nv01</text>
+<text x="618" y="512" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Mật khẩu</text>
+<rect x="618" y="526" width="512" height="46" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="633" y="556" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="400" fill="#192F36">••••••••••••</text>
+<rect x="618" y="610" width="512" height="37" rx="5" fill="#0E7365" stroke="#0E7365"/>
+<text x="630" y="633" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Đăng nhập</text>
+</svg>

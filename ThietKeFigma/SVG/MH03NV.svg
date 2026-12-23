@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F2F6F6"/>
+<rect x="0" y="0" width="230" height="800" rx="0" fill="#12252D"/>
+<text x="22" y="52" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">QUẢN LÝ BI A</text>
+<rect x="20" y="75" width="190" height="1" rx="0" fill="#3D565D"/>
+<rect x="12" y="95" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="123" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Sơ đồ bàn</text>
+<rect x="12" y="146" width="206" height="44" rx="5" fill="#0E7365"/>
+<text x="23" y="174" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Phiên chơi</text>
+<rect x="12" y="197" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="225" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Hóa đơn</text>
+<rect x="12" y="248" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="276" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Lịch và đăng ký ca</text>
+<rect x="12" y="299" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="327" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Chấm công / bàn giao</text>
+<rect x="12" y="350" width="206" height="44" rx="5" fill="#12252D"/>
+<text x="23" y="378" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Báo sự cố</text>
+<rect x="0" y="746" width="230" height="54" rx="0" fill="#203D45"/>
+<text x="23" y="777" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#B5CACC">C# WinForms · SQL Server</text>
+<rect x="230" y="0" width="1050" height="58" rx="0" fill="#FFFFFF"/>
+<text x="260" y="36" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Nhân viên mẫu 01  |  Nhân viên</text>
+<rect x="1145" y="11" width="114" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="1157" y="34" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Đăng xuất</text>
+<text x="260" y="107" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#192F36">Phiên chơi</text>
+<text x="260" y="131" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">Gọi món, chuyển bàn, xác nhận món và chốt giờ.</text>
+<rect x="260" y="151" width="992" height="261" rx="7" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="276" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Mã phiên</text>
+<rect x="276" y="190" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="286" y="213" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">PC002</text>
+<text x="520" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Mã dịch vụ</text>
+<rect x="520" y="190" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="530" y="213" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">DV01</text>
+<text x="764" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Số lượng</text>
+<rect x="764" y="190" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="774" y="213" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">2</text>
+<text x="974" y="213" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">↕</text>
+<text x="1008" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Mã chi tiết món</text>
+<rect x="1008" y="190" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="1018" y="213" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">CT002</text>
+<text x="276" y="255" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Mã bàn chuyển tới</text>
+<rect x="276" y="265" width="234" height="34" rx="4" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="286" y="288" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">B02</text>
+<rect x="276" y="319" width="89" height="37" rx="5" fill="#0E7365" stroke="#0E7365"/>
+<text x="288" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Gọi món</text>
+<rect x="373" y="319" width="89" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="385" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Xem món</text>
+<rect x="470" y="319" width="116" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="482" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Sửa số lượng</text>
+<rect x="594" y="319" width="116" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="606" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Xác nhận món</text>
+<rect x="718" y="319" width="89" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="730" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Hủy món</text>
+<rect x="815" y="319" width="102" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="827" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Chuyển bàn</text>
+<rect x="925" y="319" width="89" height="37" rx="5" fill="#0E7365" stroke="#0E7365"/>
+<text x="937" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Chốt giờ</text>
+<rect x="1022" y="319" width="89" height="37" rx="5" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="1034" y="342" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">Làm mới</text>
+<rect x="260" y="426" width="992" height="350" rx="7" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="277" y="456" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Danh sách</text>
+<text x="1077" y="455" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#566F74">Dữ liệu minh họa</text>
+<rect x="276" y="470" width="960" height="38" rx="4" fill="#12252D"/>
+<text x="284" y="494" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Mã phiên</text>
+<text x="409" y="494" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Mã NV</text>
+<text x="534" y="494" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Mã bàn</text>
+<text x="659" y="494" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Giờ mở</text>
+<text x="832" y="494" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Trạng thái</text>
+<text x="989" y="494" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Tiền giờ</text>
+<text x="1114" y="494" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Tiền DV</text>
+<rect x="276" y="508" width="960" height="38" rx="0" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="284" y="533" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">PC002</text>
+<text x="409" y="533" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">QL01</text>
+<text x="534" y="533" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">B01</text>
+<text x="659" y="533" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">16/12 18:05</text>
+<text x="832" y="533" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">ĐANG CHƠI</text>
+<text x="989" y="533" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">30.000</text>
+<text x="1114" y="533" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#192F36">30.000</text>
+</svg>

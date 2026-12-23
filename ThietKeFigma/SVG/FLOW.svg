@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F2F6F6"/>
+<rect x="0" y="0" width="1280" height="90" rx="0" fill="#12252D"/>
+<text x="30" y="52" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700" fill="#FFFFFF">Sơ đồ luồng màn hình</text>
+<text x="30" y="75" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#B5CACC">Mỗi nút mở đúng Form trong prototype; menu thay đổi theo vai trò.</text>
+<rect x="490" y="115" width="300" height="49" rx="8" fill="#DDF0EB" stroke="#CCDADA"/>
+<text x="505" y="144" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH01 / Đăng nhập</text>
+<rect x="640" y="164" width="2" height="28" rx="0" fill="#7B9A97"/>
+<rect x="490" y="192" width="300" height="49" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="505" y="221" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Kiểm tra tài khoản và vai trò</text>
+<rect x="640" y="241" width="2" height="28" rx="0" fill="#7B9A97"/>
+<rect x="325" y="269" width="630" height="2" rx="0" fill="#7B9A97"/>
+<rect x="325" y="269" width="2" height="21" rx="0" fill="#7B9A97"/>
+<rect x="955" y="269" width="2" height="21" rx="0" fill="#7B9A97"/>
+<text x="319" y="291" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#7B9A97">▼</text>
+<text x="949" y="291" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#7B9A97">▼</text>
+<text x="357" y="263" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">Chủ quán</text>
+<text x="843" y="263" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#566F74">Nhân viên</text>
+<rect x="32" y="297" width="595" height="49" rx="8" fill="#DDF0EB" stroke="#CCDADA"/>
+<text x="47" y="326" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH02  •  Menu chủ quán</text>
+<rect x="653" y="297" width="595" height="49" rx="8" fill="#DDF0EB" stroke="#CCDADA"/>
+<text x="668" y="326" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH02NV  •  Menu nhân viên</text>
+<rect x="325" y="346" width="2" height="187" rx="0" fill="#7B9A97"/>
+<rect x="955" y="346" width="2" height="187" rx="0" fill="#7B9A97"/>
+<rect x="32" y="370" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="47" y="399" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH03  Phiên chơi</text>
+<rect x="357" y="370" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="372" y="399" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH04  Hóa đơn</text>
+<rect x="32" y="438" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="47" y="467" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH05A–D  Danh mục</text>
+<rect x="357" y="438" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="372" y="467" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH06  Tạo, mở và chốt ca</text>
+<rect x="32" y="506" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="47" y="535" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH09A–C  Duyệt ca / xử lý</text>
+<rect x="357" y="506" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="372" y="535" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH10  Báo cáo doanh thu</text>
+<rect x="653" y="370" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="668" y="399" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH03NV  Phiên chơi</text>
+<rect x="978" y="370" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="993" y="399" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH04NV  Hóa đơn</text>
+<rect x="653" y="438" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="668" y="467" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH06NV  Đăng ký ca</text>
+<rect x="978" y="438" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="993" y="465" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH07  Chấm công / bàn giao</text>
+<rect x="653" y="506" width="270" height="52" rx="8" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="668" y="535" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">MH08  Báo sự cố</text>
+<text x="36" y="618" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Luồng khách: mở bàn → phiên chơi → chốt giờ → hóa đơn → thanh toán → bàn trống.</text>
+<text x="36" y="657" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#192F36">Luồng ca: mở lịch → đăng ký → duyệt/chốt → chấm công → báo sự cố (nếu có).</text>
+<text x="36" y="695" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#566F74">Sai thông tin đăng nhập: ở lại màn hình đăng nhập và nhập lại.</text>
+<text x="36" y="729" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="400" fill="#566F74">Đăng xuất: trở lại đăng nhập.</text>
+<rect x="302" y="396" width="55" height="2" rx="0" fill="#7B9A97"/>
+<text x="301" y="400" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">◀</text>
+<text x="344" y="400" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">▶</text>
+<rect x="302" y="464" width="55" height="2" rx="0" fill="#7B9A97"/>
+<text x="301" y="468" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">◀</text>
+<text x="344" y="468" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">▶</text>
+<rect x="302" y="532" width="55" height="2" rx="0" fill="#7B9A97"/>
+<text x="301" y="536" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">◀</text>
+<text x="344" y="536" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">▶</text>
+<rect x="923" y="396" width="55" height="2" rx="0" fill="#7B9A97"/>
+<text x="922" y="400" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">◀</text>
+<text x="965" y="400" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">▶</text>
+<rect x="923" y="464" width="55" height="2" rx="0" fill="#7B9A97"/>
+<text x="922" y="468" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">◀</text>
+<text x="965" y="468" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">▶</text>
+<rect x="923" y="532" width="32" height="2" rx="0" fill="#7B9A97"/>
+<text x="922" y="536" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#7B9A97">◀</text>
+</svg>

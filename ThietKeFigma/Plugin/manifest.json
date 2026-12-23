@@ -1,0 +1,15 @@
+{
+  "name": "Quản lý quán bi a — Tạo giao diện",
+  "id": "1652839405726187348",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F2F6F6"/>
+<rect x="0" y="0" width="1280" height="90" rx="0" fill="#12252D"/>
+<text x="34" y="52" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700" fill="#FFFFFF">Danh sách biểu mẫu nhập liệu (2/2)</text>
+<text x="34" y="75" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" fill="#B5CACC">Phân quyền quản lý ca, sự cố và báo cáo.</text>
+<rect x="24" y="110" width="1232" height="44" rx="6" fill="#0E7365"/>
+<text x="31" y="137" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Mã</text>
+<text x="117" y="137" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Biểu mẫu</text>
+<text x="317" y="137" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Sử dụng</text>
+<text x="437" y="137" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Thông tin nhập</text>
+<text x="802" y="137" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Hình thức</text>
+<text x="967" y="137" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Bảng SQL</text>
+<rect x="24" y="154" width="1232" height="72" rx="0" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="31" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH06</text>
+<text x="117" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Tạo và mở lịch ca</text>
+<text x="317" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chủ quán</text>
+<text x="437" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Tuần, mã ca, ngày, loại ca, số người</text>
+<text x="802" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chọn + nhập số</text>
+<text x="967" y="180" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">CaLam</text>
+<rect x="24" y="226" width="1232" height="72" rx="0" fill="#E7F0EF" stroke="#CCDADA"/>
+<text x="31" y="252" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH06NV</text>
+<text x="117" y="252" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Đăng ký ca</text>
+<text x="317" y="252" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Nhân viên</text>
+<text x="437" y="252" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Tuần, mã ca, mã đăng ký khi hủy</text>
+<text x="802" y="252" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chọn từ danh sách</text>
+<text x="967" y="252" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">DangKyCa</text>
+<rect x="24" y="298" width="1232" height="72" rx="0" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="31" y="324" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH07</text>
+<text x="117" y="324" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chấm công / bàn giao</text>
+<text x="317" y="324" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Nhân viên</text>
+<text x="437" y="324" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Mã đăng ký, lý do bất thường, bàn giao</text>
+<text x="802" y="324" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Nhập/chọn</text>
+<text x="967" y="324" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">DangKyCa</text>
+<rect x="24" y="370" width="1232" height="72" rx="0" fill="#E7F0EF" stroke="#CCDADA"/>
+<text x="31" y="396" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH08</text>
+<text x="117" y="396" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Báo sự cố</text>
+<text x="317" y="396" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Nhân viên</text>
+<text x="437" y="396" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Mã đăng ký, mã bàn (nếu có), nội dung</text>
+<text x="802" y="396" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Nhập/chọn</text>
+<text x="967" y="396" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">SuCo</text>
+<rect x="24" y="442" width="1232" height="72" rx="0" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="31" y="468" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH09A</text>
+<text x="117" y="468" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Duyệt, điều chỉnh ca</text>
+<text x="317" y="468" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chủ quán</text>
+<text x="437" y="468" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Mã đăng ký, mã ca, mã NV, lý do</text>
+<text x="802" y="468" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Nhập/chọn</text>
+<text x="967" y="468" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">DangKyCa, CaLam</text>
+<rect x="24" y="514" width="1232" height="72" rx="0" fill="#E7F0EF" stroke="#CCDADA"/>
+<text x="31" y="540" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH09B</text>
+<text x="117" y="540" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Xác nhận công</text>
+<text x="317" y="540" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chủ quán</text>
+<text x="437" y="540" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Mã đăng ký, ghi chú, vắng, giờ bổ sung</text>
+<text x="802" y="540" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chọn + nhập tay</text>
+<text x="967" y="540" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">DangKyCa</text>
+<rect x="24" y="586" width="1232" height="72" rx="0" fill="#FFFFFF" stroke="#CCDADA"/>
+<text x="31" y="612" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH09C</text>
+<text x="117" y="612" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Xử lý sự cố</text>
+<text x="317" y="612" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chủ quán</text>
+<text x="437" y="612" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Mã sự cố, hướng xử lý, kết quả</text>
+<text x="802" y="612" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Nhập/chọn</text>
+<text x="967" y="612" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">SuCo</text>
+<rect x="24" y="658" width="1232" height="72" rx="0" fill="#E7F0EF" stroke="#CCDADA"/>
+<text x="31" y="684" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#192F36">MH10</text>
+<text x="117" y="684" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Báo cáo doanh thu</text>
+<text x="317" y="684" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chủ quán</text>
+<text x="437" y="684" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Khoảng ngày cần thống kê</text>
+<text x="802" y="684" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">Chọn ngày</text>
+<text x="967" y="684" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="400" fill="#192F36">HoaDon (chỉ đọc)</text>
+</svg>
